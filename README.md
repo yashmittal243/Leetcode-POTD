@@ -23,6 +23,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2029-stone-game-ix](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2029-stone-game-ix/) | Medium |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/3345-smallest-divisible-digit-product-i/) | Easy |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/3348-smallest-divisible-digit-product-ii/) | Hard |
+| [3622-check-divisibility-by-digit-sum-and-product](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/3622-check-divisibility-by-digit-sum-and-product/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
