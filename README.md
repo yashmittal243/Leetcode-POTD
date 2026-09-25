@@ -102,6 +102,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0115-distinct-subsequences](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0115-distinct-subsequences/) | Hard |
+| [0481-magical-string](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0481-magical-string/) | Medium |
 | [0940-distinct-subsequences-ii](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0940-distinct-subsequences-ii/) | Hard |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1520-maximum-number-of-non-overlapping-substrings/) | Hard |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
@@ -133,6 +134,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0016-3sum-closest](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0016-3sum-closest/) | Medium |
 | [0141-linked-list-cycle](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0141-linked-list-cycle/) | Easy |
+| [0481-magical-string](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0481-magical-string/) | Medium |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/3302-find-the-lexicographically-smallest-valid-sequence/) | Medium |
 ## Prefix Sum
