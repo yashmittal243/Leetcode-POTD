@@ -186,6 +186,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0207-course-schedule/) | Medium |
+| [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1557-minimum-number-of-vertices-to-reach-all-nodes/) | Medium |
 | [2076-process-restricted-friend-requests](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2076-process-restricted-friend-requests/) | Hard |
 | [2858-minimum-edge-reversals-so-every-node-is-reachable](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2858-minimum-edge-reversals-so-every-node-is-reachable/) | Hard |
 | [3310-remove-methods-from-project](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/3310-remove-methods-from-project/) | Medium |
@@ -619,6 +620,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0207-course-schedule/) | Medium |
+| [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1557-minimum-number-of-vertices-to-reach-all-nodes/) | Medium |
 ## Tournament Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
