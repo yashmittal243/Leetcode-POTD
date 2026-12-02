@@ -1,55 +1,44 @@
-
 class Solution:
-    def friendRequests(self, n: int, restrictions: list[list[int]], requests: list[list[int]]) -> list[bool]:
-
+    def friendRequests(
+        self, n: int, restrictions: list[list[int]], requests: list[list[int]]
+    ) -> list[bool]:
         parent = list(range(n))
         rank = [0] * n
 
-        def find(x):
-            if parent[x] != x:
-                parent[x] = find(parent[x])
-            return parent[x]
+        def find(x: int) -> int:
+            while parent[x] != x:
+                parent[x] = parent[parent[x]]
+                x = parent[x]
+            return x
 
-        def union(x, y):
-            rootX = find(x)
-            rootY = find(y)
-
-            if rootX == rootY:
+        def union(x: int, y: int) -> None:
+            root_x, root_y = find(x), find(y)
+            if root_x == root_y:
                 return
-
-            if rank[rootX] < rank[rootY]:
-                parent[rootX] = rootY
-            elif rank[rootX] > rank[rootY]:
-                parent[rootY] = rootX
+            if rank[root_x] < rank[root_y]:
+                parent[root_x] = root_y
+            elif rank[root_x] > rank[root_y]:
+                parent[root_y] = root_x
             else:
-                parent[rootY] = rootX
-                rank[rootX] += 1
+                parent[root_y] = root_x
+                rank[root_x] += 1
 
-        result = []
-
+        result: list[bool] = []
         for u, v in requests:
-            rootU = find(u)
-            rootV = find(v)
-
-            if rootU == rootV:
+            root_u, root_v = find(u), find(v)
+            if root_u == root_v:
                 result.append(True)
                 continue
 
             allowed = True
-
             for x, y in restrictions:
-                rootX = find(x)
-                rootY = find(y)
-
-                if (rootU == rootX and rootV == rootY) or \
-                   (rootU == rootY and rootV == rootX):
+                rx, ry = find(x), find(y)
+                if (rx == root_u and ry == root_v) or (rx == root_v and ry == root_u):
                     allowed = False
                     break
 
             if allowed:
-                union(rootU, rootV)
-                result.append(True)
-            else:
-                result.append(False)
+                union(root_u, root_v)
+            result.append(allowed)
 
         return result
