@@ -138,6 +138,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0200-number-of-islands](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0200-number-of-islands/) | Medium |
+| [0207-course-schedule](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0207-course-schedule/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1267-count-servers-that-communicate/) | Medium |
@@ -150,6 +151,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0200-number-of-islands](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0200-number-of-islands/) | Medium |
+| [0207-course-schedule](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0207-course-schedule/) | Medium |
 | [0301-remove-invalid-parentheses](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [0994-rotting-oranges](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0994-rotting-oranges/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1202-smallest-string-with-swaps/) | Medium |
@@ -161,6 +163,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0207-course-schedule](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0207-course-schedule/) | Medium |
 | [2076-process-restricted-friend-requests](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2076-process-restricted-friend-requests/) | Hard |
 | [3310-remove-methods-from-project](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/3310-remove-methods-from-project/) | Medium |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
@@ -526,4 +529,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0056-merge-intervals](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0056-merge-intervals/) | Medium |
+## Topological Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0207-course-schedule](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0207-course-schedule/) | Medium |
+## Directed Acyclic Graph
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0207-course-schedule](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0207-course-schedule/) | Medium |
 <!---LeetCode Topics End-->
