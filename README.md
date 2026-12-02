@@ -27,6 +27,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0463-island-perimeter](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0463-island-perimeter/) | Easy |
 | [0493-reverse-pairs](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0493-reverse-pairs/) | Hard |
 | [0560-subarray-sum-equals-k](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0560-subarray-sum-equals-k/) | Medium |
+| [0815-bus-routes](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0815-bus-routes/) | Hard |
 | [0932-beautiful-array](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0932-beautiful-array/) | Medium |
 | [0952-largest-component-size-by-common-factor](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0952-largest-component-size-by-common-factor/) | Hard |
 | [0994-rotting-oranges](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0994-rotting-oranges/) | Medium |
@@ -185,6 +186,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0301-remove-invalid-parentheses](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [0463-island-perimeter](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0463-island-perimeter/) | Easy |
 | [0797-all-paths-from-source-to-target](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0797-all-paths-from-source-to-target/) | Medium |
+| [0815-bus-routes](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0815-bus-routes/) | Hard |
 | [0994-rotting-oranges](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0994-rotting-oranges/) | Medium |
 | [1129-shortest-path-with-alternating-colors](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1129-shortest-path-with-alternating-colors/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1202-smallest-string-with-swaps/) | Medium |
@@ -345,6 +347,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0347-top-k-frequent-elements](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0424-longest-repeating-character-replacement](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0560-subarray-sum-equals-k/) | Medium |
+| [0815-bus-routes](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0815-bus-routes/) | Hard |
 | [0952-largest-component-size-by-common-factor](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0952-largest-component-size-by-common-factor/) | Hard |
 | [1202-smallest-string-with-swaps](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1311-get-watched-videos-by-your-friends](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1311-get-watched-videos-by-your-friends/) | Medium |
