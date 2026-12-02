@@ -46,6 +46,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1882-process-tasks-using-servers](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1882-process-tasks-using-servers/) | Medium |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1944-number-of-visible-people-in-a-queue/) | Hard |
 | [2029-stone-game-ix](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2029-stone-game-ix/) | Medium |
+| [2065-maximum-path-quality-of-a-graph](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2065-maximum-path-quality-of-a-graph/) | Hard |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
@@ -187,6 +188,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0207-course-schedule/) | Medium |
 | [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1557-minimum-number-of-vertices-to-reach-all-nodes/) | Medium |
+| [2065-maximum-path-quality-of-a-graph](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2065-maximum-path-quality-of-a-graph/) | Hard |
 | [2076-process-restricted-friend-requests](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2076-process-restricted-friend-requests/) | Hard |
 | [2508-add-edges-to-make-degrees-of-all-nodes-even](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2508-add-edges-to-make-degrees-of-all-nodes-even/) | Hard |
 | [2858-minimum-edge-reversals-so-every-node-is-reachable](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2858-minimum-edge-reversals-so-every-node-is-reachable/) | Hard |
@@ -249,6 +251,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0093-restore-ip-addresses](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0093-restore-ip-addresses/) | Medium |
 | [0301-remove-invalid-parentheses](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n/) | Medium |
+| [2065-maximum-path-quality-of-a-graph](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2065-maximum-path-quality-of-a-graph/) | Hard |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/3348-smallest-divisible-digit-product-ii/) | Hard |
 ## Greedy
 | Problem Name | Difficulty |
