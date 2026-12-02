@@ -10,6 +10,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0056-merge-intervals](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0056-merge-intervals/) | Medium |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
 | [0198-house-robber](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0198-house-robber/) | Medium |
+| [0200-number-of-islands](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0200-number-of-islands/) | Medium |
 | [0219-contains-duplicate-ii](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
@@ -132,6 +133,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0200-number-of-islands](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0200-number-of-islands/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1267-count-servers-that-communicate/) | Medium |
@@ -143,6 +145,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0200-number-of-islands](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0200-number-of-islands/) | Medium |
 | [0301-remove-invalid-parentheses](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [1202-smallest-string-with-swaps](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1254-number-of-closed-islands/) | Medium |
@@ -327,6 +330,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0200-number-of-islands](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0200-number-of-islands/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1267-count-servers-that-communicate/) | Medium |
@@ -343,6 +347,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0200-number-of-islands](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0200-number-of-islands/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
