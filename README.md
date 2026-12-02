@@ -197,6 +197,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1021-remove-outermost-parentheses](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1209-remove-all-adjacent-duplicates-in-string-ii/) | Medium |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1520-maximum-number-of-non-overlapping-substrings/) | Hard |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
@@ -460,6 +461,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [1021-remove-outermost-parentheses](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) | Medium |
+| [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1209-remove-all-adjacent-duplicates-in-string-ii/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1944-number-of-visible-people-in-a-queue/) | Hard |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
