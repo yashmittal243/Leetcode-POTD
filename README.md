@@ -205,6 +205,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0115-distinct-subsequences](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0115-distinct-subsequences/) | Hard |
 | [0214-shortest-palindrome](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0214-shortest-palindrome/) | Hard |
 | [0301-remove-invalid-parentheses](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0301-remove-invalid-parentheses/) | Hard |
+| [0394-decode-string](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0394-decode-string/) | Medium |
 | [0424-longest-repeating-character-replacement](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0481-magical-string](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0481-magical-string/) | Medium |
 | [0856-score-of-parentheses](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0856-score-of-parentheses/) | Medium |
@@ -498,6 +499,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0032-longest-valid-parentheses](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0042-trapping-rain-water](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0042-trapping-rain-water/) | Hard |
 | [0085-maximal-rectangle](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0085-maximal-rectangle/) | Hard |
+| [0394-decode-string](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0394-decode-string/) | Medium |
 | [0856-score-of-parentheses](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0856-score-of-parentheses/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [1021-remove-outermost-parentheses](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1021-remove-outermost-parentheses/) | Easy |
@@ -662,5 +664,6 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0021-merge-two-sorted-lists/) | Easy |
+| [0394-decode-string](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0394-decode-string/) | Medium |
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1545-find-kth-bit-in-nth-binary-string/) | Medium |
 <!---LeetCode Topics End-->
