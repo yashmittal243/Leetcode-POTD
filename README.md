@@ -252,6 +252,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0003-longest-substring-without-repeating-characters](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
 | [0141-linked-list-cycle](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0141-linked-list-cycle/) | Easy |
+| [0146-lru-cache](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0146-lru-cache/) | Medium |
 | [0219-contains-duplicate-ii](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0424-longest-repeating-character-replacement](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1202-smallest-string-with-swaps/) | Medium |
@@ -333,6 +334,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0141-linked-list-cycle](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0141-linked-list-cycle/) | Easy |
+| [0146-lru-cache](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0146-lru-cache/) | Medium |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
@@ -475,6 +477,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0146-lru-cache](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0146-lru-cache/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 ## Data Stream
@@ -497,4 +500,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1201-ugly-number-iii](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1201-ugly-number-iii/) | Medium |
+## Doubly-Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0146-lru-cache](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0146-lru-cache/) | Medium |
 <!---LeetCode Topics End-->
