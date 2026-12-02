@@ -359,6 +359,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0023-merge-k-sorted-lists/) | Hard |
 | [0141-linked-list-cycle](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0141-linked-list-cycle/) | Easy |
 | [0146-lru-cache](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0146-lru-cache/) | Medium |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points/) | Medium |
@@ -412,6 +413,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0023-merge-k-sorted-lists/) | Hard |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
 | [0493-reverse-pairs](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0493-reverse-pairs/) | Hard |
 | [0932-beautiful-array](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0932-beautiful-array/) | Medium |
@@ -431,6 +433,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Merge Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0023-merge-k-sorted-lists/) | Hard |
 | [0493-reverse-pairs](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0493-reverse-pairs/) | Hard |
 ## Ordered Set
 | Problem Name | Difficulty |
@@ -484,6 +487,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0023-merge-k-sorted-lists/) | Hard |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
 | [1882-process-tasks-using-servers](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1882-process-tasks-using-servers/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
@@ -547,4 +551,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0207-course-schedule/) | Medium |
+## Tournament Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0023-merge-k-sorted-lists/) | Hard |
 <!---LeetCode Topics End-->
