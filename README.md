@@ -19,6 +19,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0200-number-of-islands](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0200-number-of-islands/) | Medium |
 | [0219-contains-duplicate-ii](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0238-product-of-array-except-self](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0238-product-of-array-except-self/) | Medium |
+| [0239-sliding-window-maximum](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0347-top-k-frequent-elements](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
@@ -335,6 +336,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0219-contains-duplicate-ii](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0219-contains-duplicate-ii/) | Easy |
+| [0239-sliding-window-maximum](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0424-longest-repeating-character-replacement](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
@@ -522,6 +524,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0023-merge-k-sorted-lists/) | Hard |
+| [0239-sliding-window-maximum](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0347-top-k-frequent-elements](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
 | [1882-process-tasks-using-servers](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1882-process-tasks-using-servers/) | Medium |
@@ -534,6 +537,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0239-sliding-window-maximum](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0239-sliding-window-maximum/) | Hard |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
 ## Monotonic Stack
 | Problem Name | Difficulty |
@@ -545,6 +549,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Monotonic Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0239-sliding-window-maximum](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0239-sliding-window-maximum/) | Hard |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
 ## Design
 | Problem Name | Difficulty |
@@ -600,4 +605,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0347-top-k-frequent-elements/) | Medium |
+## Range Minimum/Maximum Query
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0239-sliding-window-maximum](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0239-sliding-window-maximum/) | Hard |
 <!---LeetCode Topics End-->
