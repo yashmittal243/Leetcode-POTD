@@ -6,6 +6,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0016-3sum-closest](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0016-3sum-closest/) | Medium |
 | [0056-merge-intervals](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0056-merge-intervals/) | Medium |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
@@ -400,6 +401,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0493-reverse-pairs](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0493-reverse-pairs/) | Hard |
 | [1201-ugly-number-iii](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1201-ugly-number-iii/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
@@ -421,6 +423,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0023-merge-k-sorted-lists](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0023-merge-k-sorted-lists/) | Hard |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
 | [0493-reverse-pairs](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0493-reverse-pairs/) | Hard |
