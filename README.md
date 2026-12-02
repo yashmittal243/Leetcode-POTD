@@ -391,6 +391,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0021-merge-two-sorted-lists](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0023-merge-k-sorted-lists](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0023-merge-k-sorted-lists/) | Hard |
 | [0141-linked-list-cycle](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0141-linked-list-cycle/) | Easy |
 | [0146-lru-cache](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0146-lru-cache/) | Medium |
@@ -655,4 +656,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2223-sum-of-scores-of-built-strings](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2223-sum-of-scores-of-built-strings/) | Hard |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0021-merge-two-sorted-lists](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0021-merge-two-sorted-lists/) | Easy |
 <!---LeetCode Topics End-->
