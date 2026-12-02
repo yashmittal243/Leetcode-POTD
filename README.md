@@ -35,6 +35,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1202-smallest-string-with-swaps](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1267-count-servers-that-communicate/) | Medium |
+| [1311-get-watched-videos-by-your-friends](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1311-get-watched-videos-by-your-friends/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
@@ -188,6 +189,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1202-smallest-string-with-swaps](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1267-count-servers-that-communicate/) | Medium |
+| [1311-get-watched-videos-by-your-friends](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1311-get-watched-videos-by-your-friends/) | Medium |
 | [1765-map-of-highest-peak](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1765-map-of-highest-peak/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
@@ -201,6 +203,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0207-course-schedule/) | Medium |
 | [0797-all-paths-from-source-to-target](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0797-all-paths-from-source-to-target/) | Medium |
+| [1311-get-watched-videos-by-your-friends](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1311-get-watched-videos-by-your-friends/) | Medium |
 | [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1557-minimum-number-of-vertices-to-reach-all-nodes/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 | [2065-maximum-path-quality-of-a-graph](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2065-maximum-path-quality-of-a-graph/) | Hard |
@@ -342,6 +345,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0560-subarray-sum-equals-k](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0952-largest-component-size-by-common-factor](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0952-largest-component-size-by-common-factor/) | Hard |
 | [1202-smallest-string-with-swaps](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [1311-get-watched-videos-by-your-friends](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1311-get-watched-videos-by-your-friends/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
 | [1386-cinema-seat-allocation](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1386-cinema-seat-allocation/) | Medium |
@@ -365,6 +369,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0347-top-k-frequent-elements](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [1311-get-watched-videos-by-your-friends](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1311-get-watched-videos-by-your-friends/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1520-maximum-number-of-non-overlapping-substrings/) | Hard |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
