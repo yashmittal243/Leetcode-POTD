@@ -52,6 +52,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2029-stone-game-ix](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2029-stone-game-ix/) | Medium |
 | [2065-maximum-path-quality-of-a-graph](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2065-maximum-path-quality-of-a-graph/) | Hard |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
+| [2196-create-binary-tree-from-descriptions](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2196-create-binary-tree-from-descriptions/) | Medium |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2747-count-zero-request-servers](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2747-count-zero-request-servers/) | Medium |
@@ -367,6 +368,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Medium |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1520-maximum-number-of-non-overlapping-substrings/) | Hard |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
+| [2196-create-binary-tree-from-descriptions](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2196-create-binary-tree-from-descriptions/) | Medium |
 | [2508-add-edges-to-make-degrees-of-all-nodes-even](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2508-add-edges-to-make-degrees-of-all-nodes-even/) | Hard |
 | [2747-count-zero-request-servers](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2747-count-zero-request-servers/) | Medium |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2958-length-of-longest-subarray-with-at-most-k-frequency/) | Medium |
@@ -480,6 +482,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
 | [1339-maximum-product-of-splitted-binary-tree](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1339-maximum-product-of-splitted-binary-tree/) | Medium |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
+| [2196-create-binary-tree-from-descriptions](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2196-create-binary-tree-from-descriptions/) | Medium |
 | [2236-root-equals-sum-of-children](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2236-root-equals-sum-of-children/) | Easy |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
@@ -490,6 +493,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
 | [1339-maximum-product-of-splitted-binary-tree](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1339-maximum-product-of-splitted-binary-tree/) | Medium |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
+| [2196-create-binary-tree-from-descriptions](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2196-create-binary-tree-from-descriptions/) | Medium |
 | [2236-root-equals-sum-of-children](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2236-root-equals-sum-of-children/) | Easy |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 ## Binary Search
