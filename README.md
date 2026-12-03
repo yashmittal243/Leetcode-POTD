@@ -218,6 +218,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2203-minimum-weighted-subgraph-with-the-required-paths](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2203-minimum-weighted-subgraph-with-the-required-paths/) | Hard |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
 | [2508-add-edges-to-make-degrees-of-all-nodes-even](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2508-add-edges-to-make-degrees-of-all-nodes-even/) | Hard |
+| [2642-design-graph-with-shortest-path-calculator](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2642-design-graph-with-shortest-path-calculator/) | Hard |
 | [2685-count-the-number-of-complete-components](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2685-count-the-number-of-complete-components/) | Medium |
 | [2858-minimum-edge-reversals-so-every-node-is-reachable](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2858-minimum-edge-reversals-so-every-node-is-reachable/) | Hard |
 | [3310-remove-methods-from-project](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/3310-remove-methods-from-project/) | Medium |
@@ -599,6 +600,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
 | [1882-process-tasks-using-servers](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1882-process-tasks-using-servers/) | Medium |
 | [2203-minimum-weighted-subgraph-with-the-required-paths](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2203-minimum-weighted-subgraph-with-the-required-paths/) | Hard |
+| [2642-design-graph-with-shortest-path-calculator](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2642-design-graph-with-shortest-path-calculator/) | Hard |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
 ## Shortest Path
@@ -606,6 +608,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0743-network-delay-time](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0743-network-delay-time/) | Medium |
 | [2203-minimum-weighted-subgraph-with-the-required-paths](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2203-minimum-weighted-subgraph-with-the-required-paths/) | Hard |
+| [2642-design-graph-with-shortest-path-calculator](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2642-design-graph-with-shortest-path-calculator/) | Hard |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
 ## Queue
 | Problem Name | Difficulty |
@@ -630,6 +633,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0146-lru-cache](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0146-lru-cache/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1357-apply-discount-every-n-orders/) | Medium |
+| [2642-design-graph-with-shortest-path-calculator](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2642-design-graph-with-shortest-path-calculator/) | Hard |
 ## Data Stream
 | Problem Name | Difficulty |
 | ------- | ------- |
