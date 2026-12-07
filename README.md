@@ -130,6 +130,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1510-stone-game-iv](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1510-stone-game-iv/) | Hard |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1621-number-of-sets-of-k-non-overlapping-line-segments/) | Medium |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
 | [2571-minimum-operations-to-reduce-an-integer-to-0](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2571-minimum-operations-to-reduce-an-integer-to-0/) | Medium |
@@ -269,6 +270,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1520-maximum-number-of-non-overlapping-substrings/) | Hard |
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1545-find-kth-bit-in-nth-binary-string/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2223-sum-of-scores-of-built-strings](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2223-sum-of-scores-of-built-strings/) | Hard |
 | [2409-count-days-spent-together](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2409-count-days-spent-together/) | Easy |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
@@ -301,6 +303,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1386-cinema-seat-allocation](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1386-cinema-seat-allocation/) | Medium |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1520-maximum-number-of-non-overlapping-substrings/) | Hard |
 | [2029-stone-game-ix](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2029-stone-game-ix/) | Medium |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2571-minimum-operations-to-reduce-an-integer-to-0](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2571-minimum-operations-to-reduce-an-integer-to-0/) | Medium |
