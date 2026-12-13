@@ -18,6 +18,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0128-longest-consecutive-sequence](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0135-candy](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0135-candy/) | Hard |
+| [0139-word-break](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0139-word-break/) | Medium |
 | [0152-maximum-product-subarray](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0198-house-robber](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0198-house-robber/) | Medium |
 | [0200-number-of-islands](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0200-number-of-islands/) | Medium |
@@ -136,6 +137,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0097-interleaving-string](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0097-interleaving-string/) | Medium |
 | [0115-distinct-subsequences](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0115-distinct-subsequences/) | Hard |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
+| [0139-word-break](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0139-word-break/) | Medium |
 | [0152-maximum-product-subarray](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0198-house-robber](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0198-house-robber/) | Medium |
 | [0494-target-sum](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0494-target-sum/) | Medium |
@@ -273,6 +275,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0093-restore-ip-addresses](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0093-restore-ip-addresses/) | Medium |
 | [0097-interleaving-string](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0097-interleaving-string/) | Medium |
 | [0115-distinct-subsequences](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0115-distinct-subsequences/) | Hard |
+| [0139-word-break](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0139-word-break/) | Medium |
 | [0214-shortest-palindrome](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0214-shortest-palindrome/) | Hard |
 | [0301-remove-invalid-parentheses](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [0394-decode-string](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0394-decode-string/) | Medium |
@@ -393,6 +396,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0049-group-anagrams](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0049-group-anagrams/) | Medium |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
 | [0128-longest-consecutive-sequence](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0128-longest-consecutive-sequence/) | Medium |
+| [0139-word-break](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0139-word-break/) | Medium |
 | [0141-linked-list-cycle](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0141-linked-list-cycle/) | Easy |
 | [0146-lru-cache](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0146-lru-cache/) | Medium |
 | [0219-contains-duplicate-ii](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0219-contains-duplicate-ii/) | Easy |
@@ -667,6 +671,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0070-climbing-stairs/) | Easy |
+| [0139-word-break](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0139-word-break/) | Medium |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
 ## Fermat's Little Theorem
 | Problem Name | Difficulty |
@@ -862,6 +867,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0014-longest-common-prefix/) | Easy |
+| [0139-word-break](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0139-word-break/) | Medium |
 | [0440-k-th-smallest-in-lexicographical-order](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0440-k-th-smallest-in-lexicographical-order/) | Hard |
 | [0720-longest-word-in-dictionary](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0720-longest-word-in-dictionary/) | Medium |
 ## Minimum Spanning Tree
@@ -896,4 +902,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0494-target-sum](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0494-target-sum/) | Medium |
+## Brute-Force Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0139-word-break](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0139-word-break/) | Medium |
 <!---LeetCode Topics End-->
