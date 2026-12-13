@@ -103,6 +103,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0070-climbing-stairs/) | Easy |
+| [0292-nim-game](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0292-nim-game/) | Easy |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0836-rectangle-overlap](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0836-rectangle-overlap/) | Easy |
@@ -169,6 +170,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Minimax
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0292-nim-game](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0292-nim-game/) | Easy |
 | [1140-stone-game-ii](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1140-stone-game-ii/) | Medium |
 | [1406-stone-game-iii](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1406-stone-game-iii/) | Hard |
 | [1510-stone-game-iv](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1510-stone-game-iv/) | Hard |
@@ -176,6 +178,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Game Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0292-nim-game](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0292-nim-game/) | Easy |
 | [1140-stone-game-ii](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1140-stone-game-ii/) | Medium |
 | [1406-stone-game-iii](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1406-stone-game-iii/) | Hard |
 | [1510-stone-game-iv](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1510-stone-game-iv/) | Hard |
@@ -391,6 +394,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Nim Game
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0292-nim-game](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0292-nim-game/) | Easy |
 | [1510-stone-game-iv](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1510-stone-game-iv/) | Hard |
 | [2029-stone-game-ix](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2029-stone-game-ix/) | Medium |
 ## Sprague–Grundy Theorem
@@ -921,4 +925,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3115-maximum-prime-difference](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/3115-maximum-prime-difference/) | Medium |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0292-nim-game](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0292-nim-game/) | Easy |
+## Impartial Game
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0292-nim-game](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0292-nim-game/) | Easy |
 <!---LeetCode Topics End-->
