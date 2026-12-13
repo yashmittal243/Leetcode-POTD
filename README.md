@@ -7,6 +7,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
+| [0014-longest-common-prefix](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0014-longest-common-prefix/) | Easy |
 | [0016-3sum-closest](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0016-3sum-closest/) | Medium |
 | [0042-trapping-rain-water](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0042-trapping-rain-water/) | Hard |
 | [0049-group-anagrams](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0049-group-anagrams/) | Medium |
@@ -250,6 +251,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+| [0014-longest-common-prefix](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0014-longest-common-prefix/) | Easy |
 | [0020-valid-parentheses](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0020-valid-parentheses/) | Easy |
 | [0022-generate-parentheses](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0022-generate-parentheses/) | Medium |
 | [0032-longest-valid-parentheses](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0032-longest-valid-parentheses/) | Hard |
@@ -829,4 +831,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0307-range-sum-query-mutable](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0307-range-sum-query-mutable/) | Medium |
+## Trie
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0014-longest-common-prefix](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0014-longest-common-prefix/) | Easy |
 <!---LeetCode Topics End-->
