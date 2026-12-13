@@ -29,6 +29,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0463-island-perimeter](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0463-island-perimeter/) | Easy |
 | [0493-reverse-pairs](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0493-reverse-pairs/) | Hard |
 | [0560-subarray-sum-equals-k](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0560-subarray-sum-equals-k/) | Medium |
+| [0720-longest-word-in-dictionary](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0720-longest-word-in-dictionary/) | Medium |
 | [0731-my-calendar-ii](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0731-my-calendar-ii/) | Medium |
 | [0815-bus-routes](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0815-bus-routes/) | Hard |
 | [0932-beautiful-array](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0932-beautiful-array/) | Medium |
@@ -263,6 +264,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0394-decode-string](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0394-decode-string/) | Medium |
 | [0424-longest-repeating-character-replacement](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0481-magical-string](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0481-magical-string/) | Medium |
+| [0720-longest-word-in-dictionary](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0720-longest-word-in-dictionary/) | Medium |
 | [0856-score-of-parentheses](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0856-score-of-parentheses/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [0940-distinct-subsequences-ii](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0940-distinct-subsequences-ii/) | Hard |
@@ -378,6 +380,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0347-top-k-frequent-elements](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0424-longest-repeating-character-replacement](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0560-subarray-sum-equals-k/) | Medium |
+| [0720-longest-word-in-dictionary](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0720-longest-word-in-dictionary/) | Medium |
 | [0815-bus-routes](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0815-bus-routes/) | Hard |
 | [0952-largest-component-size-by-common-factor](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0952-largest-component-size-by-common-factor/) | Hard |
 | [1202-smallest-string-with-swaps](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1202-smallest-string-with-swaps/) | Medium |
@@ -405,6 +408,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0056-merge-intervals](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0056-merge-intervals/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
+| [0720-longest-word-in-dictionary](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0720-longest-word-in-dictionary/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1311-get-watched-videos-by-your-friends](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1311-get-watched-videos-by-your-friends/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
@@ -835,4 +839,5 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0014-longest-common-prefix/) | Easy |
+| [0720-longest-word-in-dictionary](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0720-longest-word-in-dictionary/) | Medium |
 <!---LeetCode Topics End-->
