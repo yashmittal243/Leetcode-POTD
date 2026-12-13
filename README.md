@@ -109,6 +109,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0836-rectangle-overlap](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0836-rectangle-overlap/) | Easy |
 | [0877-stone-game](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0877-stone-game/) | Medium |
+| [0913-cat-and-mouse](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0913-cat-and-mouse/) | Hard |
 | [0932-beautiful-array](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0932-beautiful-array/) | Medium |
 | [0952-largest-component-size-by-common-factor](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0952-largest-component-size-by-common-factor/) | Hard |
 | [1140-stone-game-ii](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1140-stone-game-ii/) | Medium |
@@ -150,6 +151,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0198-house-robber](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0198-house-robber/) | Medium |
 | [0494-target-sum](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0494-target-sum/) | Medium |
 | [0877-stone-game](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0877-stone-game/) | Medium |
+| [0913-cat-and-mouse](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0913-cat-and-mouse/) | Hard |
 | [0940-distinct-subsequences-ii](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0940-distinct-subsequences-ii/) | Hard |
 | [1140-stone-game-ii](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1140-stone-game-ii/) | Medium |
 | [1191-k-concatenation-maximum-sum](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1191-k-concatenation-maximum-sum/) | Medium |
@@ -175,6 +177,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0292-nim-game](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0292-nim-game/) | Easy |
 | [0877-stone-game](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0877-stone-game/) | Medium |
+| [0913-cat-and-mouse](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0913-cat-and-mouse/) | Hard |
 | [1140-stone-game-ii](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1140-stone-game-ii/) | Medium |
 | [1406-stone-game-iii](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1406-stone-game-iii/) | Hard |
 | [1510-stone-game-iv](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1510-stone-game-iv/) | Hard |
@@ -184,6 +187,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0292-nim-game](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0292-nim-game/) | Easy |
 | [0877-stone-game](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0877-stone-game/) | Medium |
+| [0913-cat-and-mouse](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0913-cat-and-mouse/) | Hard |
 | [1140-stone-game-ii](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1140-stone-game-ii/) | Medium |
 | [1406-stone-game-iii](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1406-stone-game-iii/) | Hard |
 | [1510-stone-game-iv](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1510-stone-game-iv/) | Hard |
@@ -192,6 +196,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0877-stone-game](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0877-stone-game/) | Medium |
+| [0913-cat-and-mouse](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0913-cat-and-mouse/) | Hard |
 | [1140-stone-game-ii](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1140-stone-game-ii/) | Medium |
 | [1406-stone-game-iii](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1406-stone-game-iii/) | Hard |
 | [1510-stone-game-iv](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1510-stone-game-iv/) | Hard |
@@ -251,6 +256,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0207-course-schedule](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0207-course-schedule/) | Medium |
 | [0743-network-delay-time](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0743-network-delay-time/) | Medium |
 | [0797-all-paths-from-source-to-target](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0797-all-paths-from-source-to-target/) | Medium |
+| [0913-cat-and-mouse](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0913-cat-and-mouse/) | Hard |
 | [1129-shortest-path-with-alternating-colors](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1129-shortest-path-with-alternating-colors/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1311-get-watched-videos-by-your-friends](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1311-get-watched-videos-by-your-friends/) | Medium |
@@ -690,6 +696,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0070-climbing-stairs/) | Easy |
 | [0139-word-break](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0139-word-break/) | Medium |
+| [0913-cat-and-mouse](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0913-cat-and-mouse/) | Hard |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
 ## Fermat's Little Theorem
 | Problem Name | Difficulty |
@@ -778,6 +785,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0207-course-schedule/) | Medium |
+| [0913-cat-and-mouse](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0913-cat-and-mouse/) | Hard |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 ## Directed Acyclic Graph
 | Problem Name | Difficulty |
