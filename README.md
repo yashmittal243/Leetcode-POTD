@@ -32,6 +32,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0720-longest-word-in-dictionary](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0720-longest-word-in-dictionary/) | Medium |
 | [0731-my-calendar-ii](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0731-my-calendar-ii/) | Medium |
 | [0815-bus-routes](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0815-bus-routes/) | Hard |
+| [0860-lemonade-change](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0860-lemonade-change/) | Easy |
 | [0932-beautiful-array](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0932-beautiful-array/) | Medium |
 | [0952-largest-component-size-by-common-factor](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0952-largest-component-size-by-common-factor/) | Hard |
 | [0994-rotting-oranges](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0994-rotting-oranges/) | Medium |
@@ -313,6 +314,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0860-lemonade-change](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0860-lemonade-change/) | Easy |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [1386-cinema-seat-allocation](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1386-cinema-seat-allocation/) | Medium |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1520-maximum-number-of-non-overlapping-substrings/) | Hard |
