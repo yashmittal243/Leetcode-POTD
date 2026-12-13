@@ -17,6 +17,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0128-longest-consecutive-sequence](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0128-longest-consecutive-sequence/) | Medium |
+| [0135-candy](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0135-candy/) | Hard |
 | [0152-maximum-product-subarray](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0198-house-robber](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0198-house-robber/) | Medium |
 | [0200-number-of-islands](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0200-number-of-islands/) | Medium |
@@ -316,6 +317,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0011-container-with-most-water/) | Medium |
+| [0135-candy](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0135-candy/) | Hard |
 | [0860-lemonade-change](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0860-lemonade-change/) | Easy |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [1386-cinema-seat-allocation](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1386-cinema-seat-allocation/) | Medium |
