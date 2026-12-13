@@ -133,6 +133,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0042-trapping-rain-water](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0042-trapping-rain-water/) | Hard |
 | [0070-climbing-stairs](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0070-climbing-stairs/) | Easy |
 | [0085-maximal-rectangle](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0085-maximal-rectangle/) | Hard |
+| [0097-interleaving-string](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0097-interleaving-string/) | Medium |
 | [0115-distinct-subsequences](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0115-distinct-subsequences/) | Hard |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0152-maximum-product-subarray](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0152-maximum-product-subarray/) | Medium |
@@ -270,6 +271,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0032-longest-valid-parentheses](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0049-group-anagrams](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0049-group-anagrams/) | Medium |
 | [0093-restore-ip-addresses](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0093-restore-ip-addresses/) | Medium |
+| [0097-interleaving-string](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0097-interleaving-string/) | Medium |
 | [0115-distinct-subsequences](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0115-distinct-subsequences/) | Hard |
 | [0214-shortest-palindrome](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0214-shortest-palindrome/) | Hard |
 | [0301-remove-invalid-parentheses](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0301-remove-invalid-parentheses/) | Hard |
