@@ -336,6 +336,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3331-find-subtree-sizes-after-changes](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/3348-smallest-divisible-digit-product-ii/) | Hard |
 | [3498-reverse-degree-of-a-string](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/3498-reverse-degree-of-a-string/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/3720-lexicographically-smallest-permutation-greater-than-target/) | Medium |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
@@ -370,6 +371,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2571-minimum-operations-to-reduce-an-integer-to-0](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2571-minimum-operations-to-reduce-an-integer-to-0/) | Medium |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/3302-find-the-lexicographically-smallest-valid-sequence/) | Medium |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/3348-smallest-divisible-digit-product-ii/) | Hard |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/3720-lexicographically-smallest-permutation-greater-than-target/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
@@ -455,6 +457,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) | Easy |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/3471-find-the-largest-almost-missing-integer/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/3568-minimum-moves-to-clean-the-classroom/) | Medium |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/3720-lexicographically-smallest-permutation-greater-than-target/) | Medium |
 ## Sorting
@@ -477,6 +480,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2948-make-lexicographically-smallest-array-by-swapping-elements/) | Medium |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) | Easy |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/3414-maximum-score-of-non-overlapping-intervals/) | Hard |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
@@ -503,6 +507,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0347-top-k-frequent-elements](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [2029-stone-game-ix](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2029-stone-game-ix/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/3720-lexicographically-smallest-permutation-greater-than-target/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
