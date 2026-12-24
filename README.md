@@ -108,6 +108,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0070-climbing-stairs/) | Easy |
 | [0292-nim-game](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0292-nim-game/) | Easy |
+| [0319-bulb-switcher](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0319-bulb-switcher/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0836-rectangle-overlap](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0836-rectangle-overlap/) | Easy |
@@ -962,6 +963,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0292-nim-game](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0292-nim-game/) | Easy |
+| [0319-bulb-switcher](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0319-bulb-switcher/) | Medium |
 ## Impartial Game
 | Problem Name | Difficulty |
 | ------- | ------- |
