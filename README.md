@@ -111,6 +111,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0319-bulb-switcher](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0319-bulb-switcher/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0836-rectangle-overlap](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0836-rectangle-overlap/) | Easy |
 | [0877-stone-game](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0877-stone-game/) | Medium |
 | [0913-cat-and-mouse](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0913-cat-and-mouse/) | Hard |
@@ -215,6 +216,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0200-number-of-islands](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0207-course-schedule/) | Medium |
 | [0463-island-perimeter](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0463-island-perimeter/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0687-longest-univalue-path](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0687-longest-univalue-path/) | Medium |
 | [0743-network-delay-time](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0743-network-delay-time/) | Medium |
 | [0797-all-paths-from-source-to-target](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0797-all-paths-from-source-to-target/) | Medium |
@@ -240,6 +242,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0207-course-schedule](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0207-course-schedule/) | Medium |
 | [0301-remove-invalid-parentheses](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [0463-island-perimeter](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0463-island-perimeter/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0743-network-delay-time](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0743-network-delay-time/) | Medium |
 | [0797-all-paths-from-source-to-target](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 | [0815-bus-routes](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0815-bus-routes/) | Hard |
@@ -516,6 +519,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1386-cinema-seat-allocation](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1386-cinema-seat-allocation/) | Medium |
 | [2571-minimum-operations-to-reduce-an-integer-to-0](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2571-minimum-operations-to-reduce-an-integer-to-0/) | Medium |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/3568-minimum-moves-to-clean-the-classroom/) | Medium |
