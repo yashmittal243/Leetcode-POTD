@@ -280,6 +280,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree/) | Hard |
 | [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1557-minimum-number-of-vertices-to-reach-all-nodes/) | Medium |
 | [1584-min-cost-to-connect-all-points](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
+| [1791-find-center-of-star-graph](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1791-find-center-of-star-graph/) | Easy |
 | [1971-find-if-path-exists-in-graph](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 | [2065-maximum-path-quality-of-a-graph](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2065-maximum-path-quality-of-a-graph/) | Hard |
 | [2076-process-restricted-friend-requests](https://github.com/Yashmittal243/Leetcode-POTD/tree/main/2076-process-restricted-friend-requests/) | Hard |
